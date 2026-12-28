@@ -843,7 +843,7 @@
     <div class="section-head reveal">
       <span class="eyebrow"><i></i>Portfolio</span>
       <h2>Nos <span class="grad-text">réalisations</span></h2>
-      <p>Quelques sites créés pour nos clients, présentés avec leur accord.</p>
+      <p>Notre application Kira et quelques sites créés pour nos clients, présentés avec leur accord.</p>
     </div>
     <div class="filters" id="filters"></div>
     <div class="projects" id="projects"></div>
@@ -1058,7 +1058,7 @@ const AR = {
   "← Faites glisser pour tourner · cliquez sur une carte pour en savoir plus →": "← اسحب للتدوير · اضغط على بطاقة لمعرفة المزيد →",
   "<i></i>Portfolio": "<i></i>معرض الأعمال",
   "Nos <span class=\"grad-text\">réalisations</span>": "<span class=\"grad-text\">أعمالنا</span>",
-  "Quelques sites créés pour nos clients, présentés avec leur accord.": "بعض المواقع التي صمّمناها لزبائننا، معروضة بموافقتهم.",
+  "Notre application Kira et quelques sites créés pour nos clients, présentés avec leur accord.": "تطبيقنا Kira وبعض المواقع التي صمّمناها لزبائننا، معروضة بموافقتهم.",
   "<i></i>Notre méthode": "<i></i>طريقة عملنا",
   "Votre site en <span class=\"grad-text\">4 étapes simples</span>": "موقعك في <span class=\"grad-text\">4 خطوات بسيطة</span>",
   "Échange": "النقاش",
@@ -1108,6 +1108,10 @@ const AR = {
   "Site de démonstration": "موقع تجريبي",
   "Démo": "تجريبي",
   "Voir le site": "شاهد الموقع",
+  "Voir l'application": "شاهد التطبيق",
+  "Applications": "التطبيقات",
+  "Application": "تطبيق",
+  "Application de gestion pour les agences de location de voitures en Algérie, développée par CH Solution : planning et réservations, contrats en français et en arabe, paiements, rappels de vidange et d'assurance. Sur téléphone et ordinateur, même sans internet.": "تطبيق لتسيير وكالات كراء السيارات في الجزائر، من تطوير CH Solution: التخطيط والحجوزات، العقود بالفرنسية والعربية، المدفوعات، والتذكير بتغيير الزيت والتأمين. على الهاتف والحاسوب، حتى بدون إنترنت.",
   "Voir la démo": "شاهد النموذج",
   "Dr Bouchelaghem — Chirurgien-dentiste": "د. بوشلاغم — جراح أسنان",
   "Site client": "موقع زبون",
@@ -1142,9 +1146,19 @@ const CONFIG = {
    RÉALISATIONS — ajoutez vos sites ici
    - image : chemin d'une capture d'écran (ex: "assets/projets/dentiste.jpg").
              Laissez vide "" pour afficher une maquette automatique.
+   - app   : true pour une application (le bouton dit « Voir l'application »)
    - theme : "dentaire" ou "voiture" (utilisé pour la maquette automatique)
    ===================================================================== */
 const PROJECTS = [
+  {
+    nom: "Kira",
+    categorie: "Applications",
+    theme: "voiture",
+    app: true,
+    description: "Application de gestion pour les agences de location de voitures en Algérie, développée par CH Solution : planning et réservations, contrats en français et en arabe, paiements, rappels de vidange et d'assurance. Sur téléphone et ordinateur, même sans internet.",
+    url: "", // https://kira-app-ashen.vercel.app/bienvenue/ : à ajouter quand les inscriptions seront ouvertes
+    image: "assets/projets/kira.jpg",
+  },
   {
     nom: "Arches Dental Clinic",
     categorie: "Cabinets dentaires",
@@ -1234,14 +1248,14 @@ function render(cat) {
   grid.innerHTML = PROJECTS.filter(p => cat === "Tous" || p.categorie === cat).map(p => `
     <article class="project">
       <div class="browser">
-        <div class="browser-bar"><i></i><i></i><i></i><div class="url">${p.demo ? T("Site de démonstration") : !p.url ? T("Site client") : p.url.replace(/^https?:\/\//, "")}</div></div>
-        <div class="screen">${p.image ? `<img src="${p.image}" alt="Site web ${p.nom} (${p.categorie}) réalisé par CH Solution" width="960" height="600" loading="lazy">` : mockHTML(p)}</div>
+        <div class="browser-bar"><i></i><i></i><i></i><div class="url">${p.demo ? T("Site de démonstration") : !p.url ? T(p.app ? "Application" : "Site client") : p.url.replace(/^https?:\/\//, "")}</div></div>
+        <div class="screen">${p.image ? `<img src="${p.image}" alt="${p.app ? "Application" : "Site web"} ${p.nom} (${p.categorie}) réalisé par CH Solution" width="960" height="600" loading="lazy">` : mockHTML(p)}</div>
       </div>
       <div class="project-body">
         <span class="project-tag">${T(p.categorie)}</span>${p.demo ? `<span class="demo-badge">${T("Démo")}</span>` : ""}
         <h3>${T(p.nom)}</h3>
         <p>${T(p.description)}</p>
-        ${p.url ? `<a class="project-link" href="${p.url}" target="_blank" rel="noopener">${T(p.demo ? "Voir la démo" : "Voir le site")} ↗</a>` : ""}
+        ${p.url ? `<a class="project-link" href="${p.url}" target="_blank" rel="noopener">${T(p.demo ? "Voir la démo" : p.app ? "Voir l'application" : "Voir le site")} ↗</a>` : ""}
       </div>
     </article>`).join("");
 }
