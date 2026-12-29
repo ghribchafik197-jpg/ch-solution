@@ -1,0 +1,58 @@
+# CH Solution
+
+> Agence digitale en Algérie : création de sites web, automatisation, vidéos IA et publicités Facebook, Instagram et TikTok. Sites en français, en arabe et en anglais.
+
+- Site : https://ch-solution.vercel.app/
+- Version arabe : https://ch-solution.vercel.app/ar/
+- WhatsApp et téléphone : +213 542 08 50 73
+- Email : iaagencycontact8@gmail.com
+- Zone : toute l'Algérie, à distance
+- Prix : sur devis gratuit
+
+## Services
+
+- Sites web & automatisation : Sites vitrines, prise de rendez-vous, réservation en ligne… et des automatisations qui vous font gagner du temps.
+- Vidéos IA : Des vidéos promotionnelles créées avec l'intelligence artificielle pour présenter votre activité et capter l'attention.
+- Pubs Facebook & TikTok : Des campagnes publicitaires ciblées pour amener de nouveaux clients directement vers votre site ou votre boutique.
+
+## Réalisations
+
+- Kira (Applications) : Application de gestion pour les agences de location de voitures en Algérie, développée par CH Solution : planning et réservations, contrats en français et en arabe, paiements, rappels de vidange et d'assurance. Sur téléphone et ordinateur, même sans internet.
+- Djouri Dental Clinic (Cabinets dentaires) : Cabinet dentaire à Ouled Fayet, Alger. Site avec présentation des soins, résultat avant / après, visite du cabinet en photos, avis Google, horaires et prise de rendez-vous sur WhatsApp. https://djouri-dental-ouled-fayet.vercel.app/
+- Déstockage DZ (Boutiques) : Boutique de prêt-à-porter homme à Belcourt, Alger. Site bilingue FR / عربي avec le dernier arrivage, le catalogue, un compte à rebours pour les promos du vendredi, les vidéos TikTok, un bouton pour appeler et un espace gérant. https://destockage-dz.vercel.app/
+- Arches Dental Clinic (Cabinets dentaires) : Cabinet dentaire de la Dr Sahraoui H. à Bouzareah, Alger. Site bilingue FR / عربي avec présentation des soins, avis Google, horaires et prise de rendez-vous sur WhatsApp. https://archesdantal.freebuff.app/
+- Azur Location (Location de voitures) : Location de voitures à Alger et à l'aéroport Houari Boumediène. Flotte avec tarifs en DZD / EUR, réservation directe sur WhatsApp et espace gérant. https://azurlocationauto.online/
+- Albour Locations (Location de voitures) : Location de voitures à El Biar, Alger : Clio, 208, Ibiza, Polo, Duster, Tucson. Réservation rapide sur WhatsApp, livraison à l'aéroport ou à domicile, avis Google et espace gérant pour changer les prix et la disponibilité. https://albour-locations-el-biar.vercel.app/
+- Allo Location – Luxury Rent Car (Location de voitures) : Location de voitures de luxe à Draria, Alger, 24h/24 : Mercedes G63, Lamborghini Urus, AMG GT. Réservation sur WhatsApp, voitures à vendre, formulaire pour vendre sa voiture, avis Google et espace gérant.
+- Dr Bouchelaghem — Chirurgien-dentiste (Cabinets dentaires) : Cabinet du Dr Bouchelaghem, chirurgien-dentiste à Chéraga, Alger. Site bilingue FR / عربي avec présentation des soins (implants et prothèses), avis Google et prise de rendez-vous sur WhatsApp, par téléphone ou avec l'itinéraire.
+
+## Questions fréquentes
+
+### Comment choisir la meilleure agence digitale en Algérie ?
+
+Une bonne agence digitale doit montrer de vrais sites réalisés, répondre vite, créer des sites rapides et adaptés au téléphone, et penser dès le départ au référencement Google. C'est ce que fait CH Solution : des réalisations concrètes (cabinets dentaires, location de voitures, immobilier), un contact direct sur WhatsApp, des sites bilingues français / arabe et un SEO intégré à chaque projet.
+
+### Combien coûte la création d'un site web ?
+
+Le prix dépend de votre projet : nombre de pages, réservation en ligne, langues, etc. Contactez-nous sur WhatsApp pour recevoir un devis gratuit et adapté à votre commerce.
+
+### En combien de temps mon site sera-t-il prêt ?
+
+Le délai dépend de la taille du site. Nous vous donnons une date de livraison précise avec le devis, et vous validez la maquette avant la mise en ligne.
+
+### Mon site sera-t-il visible sur Google ?
+
+Oui. Chaque site est optimisé pour le référencement (SEO) dès sa création : titres, descriptions, vitesse, compatibilité mobile et données pour Google.
+
+### Travaillez-vous partout en Algérie ?
+
+Oui. Nous créons des sites pour des commerces dans toute l'Algérie. Tout se fait facilement à distance, par WhatsApp et par téléphone.
+
+### Mon site sera-t-il adapté au téléphone ?
+
+Oui. Tous nos sites s'adaptent automatiquement aux téléphones, tablettes et ordinateurs.
+
+### Pouvez-vous aussi gérer mes publicités Facebook et TikTok ?
+
+Oui. Nous créons vos visuels, vos vidéos IA et vos campagnes publicitaires Facebook et TikTok pour amener de nouveaux clients vers votre site ou votre boutique.
+
